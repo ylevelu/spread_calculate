@@ -2,7 +2,7 @@ import asyncio
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 
-BOT_TOKEN = "8586930548:AAGH1A5a-7lg37bvCf0xR0WY52B5EAAvEdY"
+BOT_TOKEN = "YOUR BOT TOKEN"
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
@@ -57,4 +57,5 @@ async def main():
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
+
     asyncio.run(main())
